@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lúa Boutique Hotel & Spa – An Bang Beach, Hoi An</title>
+<meta name="description" content="Boutique hotel and spa a short walk from An Bang Beach, Hoi An. Sea-view rooms, outdoor pool, spa massage, daily breakfast and airport transfers.">
+<meta property="og:title" content="Lúa Boutique Hotel & Spa – An Bang Beach">
+<meta property="og:description" content="Sea-view rooms, pool and spa between Hoi An Ancient Town and An Bang Beach.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Hotel","name":"Lúa Boutique Hotel & Spa – An Bang Beach","telephone":"+84932183989","email":"luaboutiquehoianhotel@gmail.com","address":{"@type":"PostalAddress","streetAddress":"12 Mai Thuc Loan","addressLocality":"Hoi An Tay Ward, Da Nang","postalCode":"560000","addressCountry":"VN"},"checkinTime":"14:00","checkoutTime":"12:00","petsAllowed":false}
+</script>
+<style>
+:root{--p:#4B0F1E;--s:#6D1D32;--a:#8E2B44;--sup:#B23C59;--h:#CC5671;--soft:#E07A94;--light:#F7D6DC;--ink:#2a0912;--paper:#fffafb;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:300 17px/1.7 var(--sans);color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1}
+h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:1rem}
+.wrap{width:min(1160px,90%);margin:auto}
+section{padding:clamp(4rem,9vw,7rem) 0}
+.btn{display:inline-block;padding:.9rem 1.8rem;font:500 .95rem var(--sans);letter-spacing:.04em;text-decoration:none;border:1px solid var(--a);background:var(--a);color:#fff;cursor:pointer;transition:background .25s,color .25s}
+.btn:hover{background:var(--sup);border-color:var(--sup)}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.ghost:hover{background:#fff;color:var(--p)}
+:focus-visible{outline:2px solid var(--soft);outline-offset:3px}
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top,0px);transition:background .3s}
+header.solid{background:var(--s);box-shadow:0 2px 20px rgba(75,15,30,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;color:#fff}
+.logo{font:600 1.7rem var(--serif);text-decoration:none}
+.logo small{display:block;font:400 .7rem var(--sans);letter-spacing:.18em;opacity:.8;margin-top:-4px}
+.links{display:flex;gap:1.8rem;align-items:center;list-style:none;padding:0}
+.links a{text-decoration:none;font-size:.95rem;opacity:.85;padding:.3rem 0;border-bottom:1px solid transparent}
+.links a:hover,.links a.on{opacity:1;border-color:var(--soft)}
+.links .btn{opacity:1;padding:.6rem 1.2rem}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+/* hero */
+.hero{min-height:100vh;display:grid;place-items:center;background:var(--p);color:#fff;position:relative;overflow:hidden;padding:7rem 0 4rem}
+.hero::before{content:"";position:absolute;right:-10vw;top:12vh;width:min(60vw,620px);aspect-ratio:3/4;border-radius:50% 50% 0 0;background:linear-gradient(170deg,var(--sup),var(--a) 55%,var(--s));opacity:.55}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(transparent,rgba(0,0,0,.25))}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(3.4rem,11vw,8.5rem);letter-spacing:-.01em}
+.hero p{max-width:34rem;font-size:1.15rem;opacity:.9;margin:1.5rem 0 2.2rem}
+.cta{display:flex;flex-wrap:wrap;gap:1rem}
+.facts{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:3rem;font-size:.9rem;opacity:.8;list-style:none;padding:0}
+.facts li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--soft);margin-right:.6rem;vertical-align:middle}
+/* about */
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;align-items:center}
+.about p{max-width:36rem;margin-bottom:1rem}
+.arch{aspect-ratio:4/5;border-radius:999px 999px 0 0;background:linear-gradient(160deg,var(--light),var(--soft) 60%,var(--h));display:grid;place-items:end center;padding:2rem;color:var(--p);font:italic 500 1.3rem var(--serif);text-align:center}
+/* rooms */
+.rooms{background:var(--light)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin-top:2.5rem}
+.room{background:#fff;border-top:3px solid var(--a);padding:2rem 1.6rem;display:flex;flex-direction:column}
+.room h3{font-size:1.6rem;margin-bottom:.6rem}
+.room ul{list-style:none;padding:0;font-size:.95rem;color:#5a2f3a;flex:1;margin-bottom:1.4rem}
+.room a{color:var(--a);font-weight:500;text-decoration:none}
+.room a:hover{color:var(--sup)}
+/* amenities */
+.amen{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2.5rem 3rem;margin-top:2.5rem}
+.amen h3{font-size:1.45rem;color:var(--a);margin-bottom:.3rem}
+.amen p{font-size:.95rem}
+/* gallery */
+.gal{background:var(--s);color:#fff}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:.8rem;margin-top:2rem}
+.tile{border:0;cursor:zoom-in;color:#fff;font:italic 500 1.25rem var(--serif);display:flex;align-items:flex-end;padding:1rem;text-align:left;background-size:cover;background-position:center;transition:filter .3s}
+.tile:hover{filter:brightness(1.12)}
+.tile.big{grid-column:span 2;grid-row:span 2}
+.t1{background:linear-gradient(200deg,var(--h),var(--p))}.t2{background:linear-gradient(160deg,var(--soft),var(--a))}
+.t3{background:linear-gradient(130deg,var(--sup),var(--s))}.t4{background:linear-gradient(190deg,var(--light),var(--h))}
+.t5{background:linear-gradient(150deg,var(--a),var(--p))}
+.note{font-size:.85rem;opacity:.7;margin-top:1rem}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(43,8,17,.92);display:none;place-items:center;padding:5vw}
+.lb.open{display:grid}
+.lb div{width:min(900px,100%);aspect-ratio:3/2;display:flex;align-items:flex-end;padding:2rem;color:#fff;font:italic 500 2rem var(--serif);background-size:cover;background-position:center}
+.lb button{position:absolute;top:calc(1rem + env(safe-area-inset-top,0px));right:1.2rem;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer}
+/* reviews */
+.score{font:500 clamp(4rem,10vw,6rem)/1 var(--serif);color:var(--a)}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;margin-top:2.5rem}
+blockquote{font:italic 500 1.4rem/1.4 var(--serif);border-left:2px solid var(--h);padding-left:1.4rem}
+blockquote cite{display:block;font:400 .85rem var(--sans);color:#7a4a56;margin-top:.8rem;font-style:normal}
+/* location & contact */
+.loc{background:var(--light)}
+.split{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem;align-items:start}
+.map{width:100%;aspect-ratio:4/3;border:0;filter:saturate(.8)}
+dl{margin:1.5rem 0 2rem}dt{font-weight:500;color:var(--a);margin-top:1rem}dd{margin:0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:grid;gap:.3rem;font-size:.85rem;font-weight:500;color:var(--s)}
+input,textarea{font:inherit;padding:.8rem;border:1px solid #d9b3bd;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-color:var(--a)}
+.full{grid-column:1/-1}
+.formnote{font-size:.8rem;color:#7a4a56}
+footer{background:var(--p);color:#f3d9df;padding:4rem 0 calc(2rem + env(safe-area-inset-bottom,0px));font-size:.92rem}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1.4fr;gap:2.5rem}
+footer h3{color:#fff;font-size:1.3rem;margin-bottom:.8rem}
+footer ul{list-style:none;padding:0}footer a{text-decoration:none}footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:3rem;padding-top:1.5rem;font-size:.8rem;opacity:.7}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:860px){
+.burger{display:block}
+.links{position:fixed;inset:72px 0 auto;flex-direction:column;background:var(--s);padding:1.5rem 5% 2rem;gap:1rem;display:none}
+.links.open{display:flex}
+.about,.split,.fgrid{grid-template-columns:1fr}
+.arch{max-width:340px}
+.tiles{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+form{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header id="top">
+<nav class="wrap nav" aria-label="Main">
+<a href="#home" class="logo">Lúa<small>Boutique Hotel & Spa</small></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+<ul class="links">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#rooms">Rooms</a></li>
+<li><a href="#gallery">Gallery</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li>
+<li><a href="#contact" class="btn">Book your stay</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="wrap">
+<h1>Lúa Boutique<br>Hội An</h1>
+<p>A small boutique hotel and spa between the lantern-lit Ancient Town and An Bang Beach. Sea-view rooms, an outdoor pool and a massage room, steps from the sand.</p>
+<div class="cta"><a href="#contact" class="btn">Book your stay</a><a href="#rooms" class="btn ghost">See the rooms</a></div>
+<ul class="facts"><li>3 min walk to An Bang Beach</li><li>Breakfast included</li><li>Airport pick-up</li><li>Reception open 24 hours</li></ul>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap about">
+<div class="reveal">
+<h2>Sea air by day, lanterns by night</h2>
+<p>Lúa Boutique opened in 2026 in the quiet Cam An area of Hội An. Mornings start with breakfast and sunlight, afternoons are for the beach, and evenings are a short ride from the glowing streets of the Ancient Town.</p>
+<p>It's a boutique house rather than a large resort: elegant rooms, a pool for slow afternoons, a spa for unwinding, and a team that looks after every guest personally.</p>
+</div>
+<div class="arch reveal">Touch the blue sea,<br>embrace the ancient town</div>
+</div>
+</section>
+
+<section class="rooms" id="rooms">
+<div class="wrap">
+<h2 class="reveal">Rooms</h2>
+<p class="reveal">Every room has air conditioning, free Wi-Fi, a safe and complimentary toiletries.</p>
+<div class="grid">
+<article class="room reveal"><h3>Studio Ocean View with Bathtub</h3><ul><li>1 queen bed</li><li>Ocean view</li><li>Bathtub</li></ul><a href="#contact">Ask about this room</a></article>
+<article class="room reveal"><h3>Deluxe Sea View</h3><ul><li>1 king bed</li><li>Sea view</li></ul><a href="#contact">Ask about this room</a></article>
+<article class="room reveal"><h3>Family Room with Sea View</h3><ul><li>1 king + 1 single bed</li><li>36 m², floors 3–4</li><li>TV with streaming</li></ul><a href="#contact">Ask about this room</a></article>
+<article class="room reveal"><h3>Junior Suite, Beach View</h3><ul><li>1 king bed + sofa bed</li><li>50 m², sleeps 2</li><li>Beach view</li></ul><a href="#contact">Ask about this room</a></article>
+</div>
+</div>
+</section>
+
+<section id="amenities">
+<div class="wrap">
+<h2 class="reveal">Stay well</h2>
+<div class="amen">
+<div class="reveal"><h3>Spa & massage</h3><p>An on-site spa and massage room for the end of a beach day.</p></div>
+<div class="reveal"><h3>Outdoor pool</h3><p>Open daily 9 am to 9 pm, with a sunbathing area alongside.</p></div>
+<div class="reveal"><h3>Breakfast buffet</h3><p>Included every morning from 6:30 to 10:00 at the hotel restaurant.</p></div>
+<div class="reveal"><h3>Airport transfers</h3><p>Pick-up and drop-off can be arranged with the front desk.</p></div>
+<div class="reveal"><h3>Easy arrivals</h3><p>Free private parking, free luggage storage and a 24-hour reception.</p></div>
+<div class="reveal"><h3>Laundry & concierge</h3><p>Laundry and dry cleaning, plus help with tours, tickets and car rental.</p></div>
+</div>
+</div>
+</section>
+
+<section class="gal" id="gallery">
+<div class="wrap">
+<h2>Gallery</h2>
+<div class="tiles">
+<button class="tile big t1" data-cap="Outdoor pool">Outdoor pool</button>
+<button class="tile t2" data-cap="Sea-view room">Sea-view room</button>
+<button class="tile t3" data-cap="Spa">Spa</button>
+<button class="tile t4" data-cap="An Bang Beach">An Bang Beach</button>
+<button class="tile t5" data-cap="Breakfast">Breakfast</button>
+</div>
+<p class="note">Photo slots: add the hotel's own photos with style="background-image:url(...)" on each tile.</p>
+</div>
+<div class="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button aria-label="Close">×</button><div></div></div>
+</section>
+
+<section id="reviews">
+<div class="wrap">
+<div class="reveal"><div class="score">10/10</div><p>Guest scores on Agoda and Expedia for cleanliness, facilities, location and service.</p></div>
+<div class="revs">
+<blockquote class="reveal">Beautiful room with a great view from the balcony.<cite>Guest review, VacationRenter</cite></blockquote>
+<blockquote class="reveal">Excellent hotel, very bright and pleasant interior.<cite>Guest review on Trip.com, translated from Russian</cite></blockquote>
+<blockquote class="reveal">We felt so at home that we extended our stay to 11 nights.<cite>Guest review, translated from German</cite></blockquote>
+</div>
+</div>
+</section>
+
+<section class="loc" id="contact">
+<div class="wrap split">
+<div>
+<h2>Find us & book</h2>
+<dl>
+<dt>Address</dt><dd>12 Mai Thuc Loan, Hoi An Tay Ward, Da Nang 560000, Vietnam</dd>
+<dt>Phone</dt><dd><a href="tel:+84932183989">+84 932 183 989</a></dd>
+<dt>Email</dt><dd><a href="mailto:luaboutiquehoianhotel@gmail.com">luaboutiquehoianhotel@gmail.com</a></dd>
+<dt>Check-in / out</dt><dd>From 14:00 · by 12:00. Pets are not allowed.</dd>
+</dl>
+<div class="cta"><a class="btn" href="tel:+84932183989">Call now</a><a class="btn" style="background:var(--s);border-color:var(--s)" href="https://maps.app.goo.gl/fVDFgfNuxJWDkrPF8" target="_blank" rel="noopener">Get directions</a></div>
+</div>
+<div>
+<iframe class="map" loading="lazy" title="Map of Lúa Boutique Hotel & Spa" src="https://www.google.com/maps?q=L%C3%BAa+Boutique+Hotel+%26+Spa+An+Bang+Beach+Hoi+An&output=embed"></iframe>
+<form id="f" style="margin-top:2rem">
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Subject<input name="subject" placeholder="e.g. Sea-view room, 12–15 March"></label>
+<label class="full">Message<textarea name="message" rows="4" required></textarea></label>
+<button class="btn full" type="submit">Send inquiry</button>
+<p class="formnote full">Sending opens your email app with the inquiry addressed to the hotel.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap fgrid">
+<div><h3>Lúa Boutique Hotel & Spa</h3><p>A boutique hotel and spa near An Bang Beach, Hội An, with sea-view rooms, a pool and daily breakfast.</p></div>
+<div><h3>Explore</h3><ul><li><a href="#about">About</a></li><li><a href="#rooms">Rooms</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h3>Contact</h3><ul><li>12 Mai Thuc Loan, Hoi An Tay Ward, Da Nang</li><li><a href="tel:+84932183989">+84 932 183 989</a></li><li><a href="mailto:luaboutiquehoianhotel@gmail.com">luaboutiquehoianhotel@gmail.com</a></li></ul></div>
+</div>
+<div class="wrap copy">© <span id="y"></span> Lúa Boutique Hotel & Spa – An Bang Beach. All rights reserved.</div>
+</footer>
+
+<script>
+const hd=document.querySelector('header'),links=document.querySelector('.links'),bg=document.querySelector('.burger');
+const onScroll=()=>hd.classList.toggle('solid',scrollY>40);onScroll();addEventListener('scroll',onScroll,{passive:true});
+bg.onclick=()=>{const o=links.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+links.querySelectorAll('a').forEach(a=>a.onclick=()=>{links.classList.remove('open');bg.setAttribute('aria-expanded',false)});
+const secs=[...document.querySelectorAll('main section[id]')],navA=[...links.querySelectorAll('a:not(.btn)')];
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navA.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>io2.observe(s));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const lb=document.querySelector('.lb'),lbv=lb.querySelector('div');
+document.querySelectorAll('.tile').forEach(t=>t.onclick=()=>{lbv.className=t.className.replace('tile','').replace('big','');lbv.style.backgroundImage=t.style.backgroundImage;lbv.textContent=t.dataset.cap;lb.classList.add('open')});
+const close=()=>lb.classList.remove('open');lb.querySelector('button').onclick=close;lb.onclick=e=>{if(e.target===lb)close()};addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
+const body=`Name: ${d.get('name')}\nEmail: ${d.get('email')}\nPhone: ${d.get('phone')}\n\n${d.get('message')}`;
+location.href=`mailto:luaboutiquehoianhotel@gmail.com?subject=${encodeURIComponent(d.get('subject')||'Website inquiry')}&body=${encodeURIComponent(body)}`};
+document.getElementById('y').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
